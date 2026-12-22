@@ -6,6 +6,7 @@ My LeetCode problem-solving journey
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
@@ -13,6 +14,7 @@ My LeetCode problem-solving journey
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -25,6 +27,7 @@ My LeetCode problem-solving journey
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
@@ -32,5 +35,6 @@ My LeetCode problem-solving journey
 ## Stack
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
 <!---LeetCode Topics End-->
