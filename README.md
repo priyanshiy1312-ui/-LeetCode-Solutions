@@ -10,6 +10,7 @@ My LeetCode problem-solving journey
 | [0101-symmetric-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Depth-First Search
@@ -18,6 +19,7 @@ My LeetCode problem-solving journey
 | [0094-binary-tree-inorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0101-symmetric-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Breadth-First Search
@@ -25,6 +27,7 @@ My LeetCode problem-solving journey
 | ------- |
 | [0101-symmetric-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0226-invert-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Binary Tree
@@ -34,6 +37,7 @@ My LeetCode problem-solving journey
 | [0101-symmetric-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Stack
