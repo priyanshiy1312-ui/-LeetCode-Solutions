@@ -9,6 +9,7 @@ My LeetCode problem-solving journey
 | [0094-binary-tree-inorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0101-symmetric-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0113-path-sum-ii](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0113-path-sum-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
@@ -47,6 +48,7 @@ My LeetCode problem-solving journey
 | ------- |
 | [0101-symmetric-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
@@ -60,6 +62,7 @@ My LeetCode problem-solving journey
 | [0094-binary-tree-inorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0101-symmetric-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0113-path-sum-ii](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0113-path-sum-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
