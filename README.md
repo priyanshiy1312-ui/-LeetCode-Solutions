@@ -7,6 +7,7 @@ My LeetCode problem-solving journey
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
@@ -31,6 +32,7 @@ My LeetCode problem-solving journey
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0113-path-sum-ii](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0113-path-sum-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -64,6 +66,7 @@ My LeetCode problem-solving journey
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
@@ -93,6 +96,7 @@ My LeetCode problem-solving journey
 ## Binary Search Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
