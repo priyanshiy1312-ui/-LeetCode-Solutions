@@ -37,6 +37,7 @@ My LeetCode problem-solving journey
 | [0700-search-in-a-binary-search-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0968-binary-tree-cameras](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0968-binary-tree-cameras) |
+| [0979-distribute-coins-in-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Depth-First Search
@@ -65,6 +66,7 @@ My LeetCode problem-solving journey
 | [0637-average-of-levels-in-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0968-binary-tree-cameras](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0968-binary-tree-cameras) |
+| [0979-distribute-coins-in-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -115,6 +117,7 @@ My LeetCode problem-solving journey
 | [0700-search-in-a-binary-search-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0968-binary-tree-cameras](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0968-binary-tree-cameras) |
+| [0979-distribute-coins-in-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Stack
@@ -155,6 +158,7 @@ My LeetCode problem-solving journey
 | [0124-binary-tree-maximum-path-sum](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0968-binary-tree-cameras) |
+| [0979-distribute-coins-in-binary-tree](https://github.com/priyanshiy1312-ui/-LeetCode-Solutions/tree/master/0979-distribute-coins-in-binary-tree) |
 ## Dynamic Programming
 |  |
 | ------- |
